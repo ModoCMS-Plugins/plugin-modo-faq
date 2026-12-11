@@ -1,0 +1,223 @@
+/* Modo FAQ - frontend styles (no external dependencies) */
+.modo-faq {
+    --modo-faq-bg: rgba(15, 23, 42, .035);
+    --modo-faq-bg-hover: rgba(15, 23, 42, .06);
+    --modo-faq-border: rgba(15, 23, 42, .14);
+    --modo-faq-text: inherit;
+    --modo-faq-muted: #64748b;
+    --modo-faq-accent: #2563eb;
+    box-sizing: border-box;
+    margin: 0 0 1.75rem;
+    color: var(--modo-faq-text);
+    font-size: inherit;
+    line-height: 1.6;
+}
+
+.modo-faq *,
+.modo-faq *::before,
+.modo-faq *::after {
+    box-sizing: border-box;
+}
+
+.modo-faq__title {
+    margin: 0 0 .5rem;
+    font-size: 1.35em;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.modo-faq__description {
+    margin: 0 0 1rem;
+    color: var(--modo-faq-muted);
+}
+
+.modo-faq__items {
+    display: flex;
+    flex-direction: column;
+    gap: .55rem;
+}
+
+.modo-faq__item {
+    border: 1px solid var(--modo-faq-border);
+    border-radius: 10px;
+    background: transparent;
+    overflow: clip;
+}
+
+.modo-faq__item[open] {
+    background: var(--modo-faq-bg);
+}
+
+.modo-faq__question {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: .75rem;
+    margin: 0;
+    padding: .85rem 1rem;
+    padding-right: 2.6rem;
+    font-weight: 650;
+    line-height: 1.45;
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+}
+
+.modo-faq__question::-webkit-details-marker {
+    display: none;
+}
+
+.modo-faq__question:hover {
+    background: var(--modo-faq-bg-hover);
+}
+
+.modo-faq__question:focus-visible {
+    outline: 2px solid var(--modo-faq-accent);
+    outline-offset: -2px;
+    border-radius: 9px;
+}
+
+.modo-faq__question-text {
+    flex: 1 1 auto;
+}
+
+.modo-faq__marker {
+    position: absolute;
+    top: 50%;
+    right: 1rem;
+    width: .7rem;
+    height: .7rem;
+    margin-top: -.45rem;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform .18s ease;
+    opacity: .65;
+}
+
+.modo-faq__item[open] > .modo-faq__question .modo-faq__marker {
+    transform: rotate(225deg);
+    margin-top: -.2rem;
+}
+
+.modo-faq__answer {
+    padding: 0 1rem 1rem;
+    overflow-wrap: anywhere;
+}
+
+.modo-faq__answer > :first-child {
+    margin-top: 0;
+}
+
+.modo-faq__answer > :last-child {
+    margin-bottom: 0;
+}
+
+.modo-faq__answer p,
+.modo-faq__answer ul,
+.modo-faq__answer ol,
+.modo-faq__answer pre,
+.modo-faq__answer blockquote {
+    margin: 0 0 .75rem;
+}
+
+.modo-faq__answer ul,
+.modo-faq__answer ol {
+    padding-left: 1.4rem;
+}
+
+.modo-faq__answer pre {
+    overflow-x: auto;
+    padding: .75rem .9rem;
+    border-radius: 8px;
+    background: rgba(15, 23, 42, .07);
+    font-size: .9em;
+}
+
+.modo-faq__answer code {
+    padding: .12em .35em;
+    border-radius: 4px;
+    background: rgba(15, 23, 42, .07);
+    font-size: .9em;
+}
+
+.modo-faq__answer pre code {
+    padding: 0;
+    background: transparent;
+}
+
+.modo-faq__answer blockquote {
+    padding-left: .9rem;
+    border-left: 3px solid var(--modo-faq-border);
+    color: var(--modo-faq-muted);
+}
+
+.modo-faq__answer a {
+    color: var(--modo-faq-accent);
+    text-underline-offset: 2px;
+}
+
+.modo-faq__answer a:hover,
+.modo-faq__answer a:focus-visible {
+    text-decoration-thickness: 2px;
+}
+
+/* Cards style */
+.modo-faq--boxed .modo-faq__item {
+    background: var(--modo-faq-bg);
+    border-radius: 12px;
+}
+
+.modo-faq--boxed .modo-faq__item[open] {
+    box-shadow: 0 10px 24px -18px rgba(15, 23, 42, .45);
+}
+
+/* Minimal style */
+.modo-faq--minimal .modo-faq__items {
+    gap: 0;
+}
+
+.modo-faq--minimal .modo-faq__item {
+    border-width: 0 0 1px;
+    border-radius: 0;
+    background: transparent;
+}
+
+.modo-faq--minimal .modo-faq__item[open] {
+    background: transparent;
+}
+
+.modo-faq--minimal .modo-faq__question {
+    padding-left: 0;
+    padding-right: 2rem;
+}
+
+.modo-faq--minimal .modo-faq__answer {
+    padding-left: 0;
+    padding-right: 2rem;
+}
+
+.modo-faq--minimal .modo-faq__marker {
+    right: .15rem;
+}
+
+@media (prefers-color-scheme: dark) {
+    .modo-faq {
+        --modo-faq-bg: rgba(255, 255, 255, .055);
+        --modo-faq-bg-hover: rgba(255, 255, 255, .09);
+        --modo-faq-border: rgba(255, 255, 255, .16);
+        --modo-faq-muted: #a7b0c0;
+        --modo-faq-accent: #7aa7ff;
+    }
+
+    .modo-faq__answer pre,
+    .modo-faq__answer code {
+        background: rgba(255, 255, 255, .09);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .modo-faq__marker {
+        transition: none;
+    }
+}

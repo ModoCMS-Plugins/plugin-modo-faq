@@ -1,0 +1,19 @@
+{
+  "id": "modo-faq",
+  "name": "Modo FAQ",
+  "version": "1.0.0",
+  "author": "multicolor-rgb",
+  "author_url": "https://ko-fi.com/multicolorplugins",
+  "plugin_url": "https://github.com/ModoCMS-Plugins/plugin-modo-faq",
+  "donate_url": "https://ko-fi.com/multicolorplugins",
+  "entry": "modo-faq.php",
+  "license": "MIT",
+  "description": "Zestawy pytań i odpowiedzi z dostępnym renderowaniem details/summary, shortcodeami, JSON-LD FAQPage oraz importem i eksportem JSON.",
+  "description_en": "FAQ sets with accessible details/summary rendering, shortcodes, JSON-LD FAQPage and JSON import/export.",
+  "languages": ["pl", "en"],
+  "tags": ["content", "faq", "seo", "accessibility", "json-ld"],
+  "requires": {
+    "php": ">=8.0",
+    "modo": ">=3.0"
+  }
+}
