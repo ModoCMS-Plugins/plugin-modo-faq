@@ -146,6 +146,10 @@ slug are deleted before import.
 
 ---
 
+## Credits
+
+- **FAQ** — **Martin Vlcek**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-FAQ). Functional inspiration only; the Modo CMS implementation was written independently and does not copy the original code.
+
 ## 8. License
 
 MIT — see [LICENSE](LICENSE).

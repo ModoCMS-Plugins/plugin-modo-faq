@@ -7,6 +7,7 @@
  * Author URI: https://ko-fi.com/multicolorplugins
  * Plugin URI: https://github.com/ModoCMS-Plugins/plugin-modo-faq
  * Text Domain: modo-faq
+ * Credits: FAQ by Martin Vlcek (functional inspiration).
  *
  * @package ModoFaq
  */

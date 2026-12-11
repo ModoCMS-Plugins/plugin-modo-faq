@@ -10,10 +10,27 @@
   "license": "MIT",
   "description": "Zestawy pytań i odpowiedzi z dostępnym renderowaniem details/summary, shortcodeami, JSON-LD FAQPage oraz importem i eksportem JSON.",
   "description_en": "FAQ sets with accessible details/summary rendering, shortcodes, JSON-LD FAQPage and JSON import/export.",
-  "languages": ["pl", "en"],
-  "tags": ["content", "faq", "seo", "accessibility", "json-ld"],
+  "languages": [
+    "pl",
+    "en"
+  ],
+  "tags": [
+    "content",
+    "faq",
+    "seo",
+    "accessibility",
+    "json-ld"
+  ],
   "requires": {
     "php": ">=8.0",
     "modo": ">=3.0"
-  }
+  },
+  "credits": [
+    {
+      "name": "FAQ",
+      "author": "Martin Vlcek",
+      "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-FAQ",
+      "note": "Functional inspiration only; independent implementation for Modo CMS."
+    }
+  ]
 }

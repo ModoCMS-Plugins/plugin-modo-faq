@@ -147,6 +147,10 @@ samym slugu są usuwane przed importem.
 
 ---
 
+## Inspiracja
+
+- **FAQ** — **Martin Vlcek**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-FAQ). Inspiracja funkcjonalna; implementacja dla Modo CMS została napisana od zera i nie kopiuje kodu oryginału.
+
 ## 8. Licencja
 
 MIT — szczegóły w pliku [LICENSE](LICENSE).
